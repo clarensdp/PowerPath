@@ -22,7 +22,7 @@ The [Chatham County GIS electric-district layer](https://gisservices.chathamcoun
 
 Attach a supporting file in the Evidence room, enter gross MW, connection cost and the date in Site energy data, then explicitly select that utility study in a grid case. An analyst can identify the issuer and attest that the attached document confirms service. The snapshot retains the classification, document hash and transcribed values. PowerPath does not authenticate the issuer or interpret whether the document constitutes a commitment. Explicit hypotheses remain available.
 
-`POWERPATH_EIA_API_KEY` enables EIA references in the existing energy selector. A grid case can use an explicitly entered price or the saved underwriting price for that parcel. `POWERPATH_NREL_API_KEY` enables PVWatts monthly AC estimates. Explicit 12-month solar energy assumptions can be used without keys. Export configured variables before starting the local server.
+`POWERPATH_EIA_API_KEY` enables EIA references in the existing energy selector. A grid case can use an explicitly entered price or the saved underwriting price for that parcel. `POWERPATH_NREL_API_KEY` enables PVWatts monthly AC estimates. Explicit 12-month solar energy assumptions can be used without keys. Set the keys in `.env` and start the local server with `./run_local.sh`.
 
 ## Modeling and persistence
 

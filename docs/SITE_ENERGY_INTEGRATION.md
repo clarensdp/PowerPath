@@ -94,14 +94,12 @@ distances, not engineering cable routes or interconnection costs. Search radius 
 
 ## Setup
 
-Use the existing Python environment and `./run_local.sh`; no new runtime dependencies
-are required. API keys stay on the server. `.env.example` lists the settings, but the
-launcher does **not** automatically source `.env` files. Export them in the launch shell:
+Set `POWERPATH_EIA_API_KEY` and `POWERPATH_NREL_API_KEY` in the repository's `.env`.
+Use `.env.example` as a template. The launcher loads `.env` before startup and API
+keys stay on the server.
 
 ```bash
 source .venv/bin/activate
-export POWERPATH_EIA_API_KEY='your-eia-key'
-export POWERPATH_NREL_API_KEY='your-nrel-or-nlr-key'
 ./run_local.sh
 ```
 
